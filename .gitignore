@@ -1,0 +1,9 @@
+/.pgdata/
+/.lab6.lock
+/.init-*/
+/cpp/incidents
+/go/incidents
+*.pdf
+*.docx
+.~lock.*
+/.pgdata6/
